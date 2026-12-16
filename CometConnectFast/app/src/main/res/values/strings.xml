@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Shows the Comet Connect Fast panel and performs the swipes and taps that solve Comet Connect levels. It does not read the screen.</string>
+</resources>
